@@ -1,9 +1,9 @@
-📰 #NEWSIFY
-Overview
+📰 *NEWSIFY*
 
-THE_INFORMER is a web-based news application that fetches and displays the latest news articles based on user search queries. It uses the NewsAPI to retrieve real-time news data and presents it in a clean, intuitive, and user-friendly interface. Users can explore news across various topics and view essential article details such as title, source, publication date, and a short description.
 
-✨ Features
+NEWSIFY is a web-based news application that fetches and displays the latest news articles based on user search queries. It uses the NewsAPI to retrieve real-time news data and presents it in a clean, intuitive, and user-friendly interface. Users can explore news across various topics and view essential article details such as title, source, publication date, and a short description.
+
+-Features
 
 Real-Time News Fetching: Retrieves the latest news articles based on user search queries using the NewsAPI.
 
@@ -21,7 +21,7 @@ Brief description
 
 Responsive Design: Provides a smooth and consistent user experience across desktops, tablets, and mobile devices.
 
-🛠️ Technologies Used
+- Technologies Used
 
 HTML: Creates the structure and layout of the web application.
 
